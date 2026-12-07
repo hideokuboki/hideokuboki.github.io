@@ -1,1 +1,1 @@
-# hideokuboki-bot.github.io
+# hideokuboki.github.io
